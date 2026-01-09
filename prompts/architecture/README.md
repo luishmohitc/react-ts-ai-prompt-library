@@ -1,0 +1,1 @@
+# Architecture Prompts (React + TypeScript)
